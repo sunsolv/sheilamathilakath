@@ -588,3 +588,10 @@ body:not(.home) .hero.cinema .wrap{padding-bottom:clamp(44px,7vh,80px);padding-t
 .voice figcaption{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .voice cite,.spotlight cite{font-style:normal;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
 @media (max-width:760px){.spotlight{grid-template-columns:minmax(0,1fr)}}
+
+/* Photo gallery */
+.gallery{display:flex;gap:clamp(12px,1.6vw,22px);margin-top:clamp(28px,4vw,48px);align-items:flex-start}
+.gallery figure{flex:var(--r) 1 0;min-width:0;margin:0}
+.gallery+.gallery{margin-top:clamp(12px,1.6vw,22px)}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:var(--r);object-fit:cover;border-radius:6px}
+@media (max-width:700px){.gallery{flex-direction:column}.gallery figure{flex:none;width:100%}}

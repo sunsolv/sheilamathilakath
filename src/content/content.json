@@ -677,7 +677,7 @@
         },
         {
           "_type": "split",
-          "imageSide": "right",
+          "imageSide": "left",
           "image": "/assets/coaching-session.webp",
           "imageAlt": "Sheila Mathilakath taking notes during a one-to-one coaching session",
           "eyebrow": "What it is",
@@ -988,8 +988,8 @@
         {
           "_type": "split",
           "imageSide": "right",
-          "image": "/assets/bloom.jpg",
-          "imageAlt": "Pink dahlias in bloom against a stone wall",
+          "image": "/assets/icm-laughing-friends.jpg",
+          "imageAlt": "Two women laughing together with their arms around each other",
           "eyebrow": "I Complete Me",
           "heading": "Learn to",
           "headingEm": "breathe again.",
@@ -1076,10 +1076,36 @@
           ]
         },
         {
-          "_type": "imageBand",
-          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/Rp46Jslider4.jpg",
-          "imageAlt": "A retreat group standing together with mountains behind them",
-          "heading": "Arrive as strangers. Leave as a soul squad."
+          "_type": "gallery",
+          "heading": "Arrive as strangers.",
+          "headingEm": "Leave as a soul squad.",
+          "photos": [
+            {
+              "image": "/assets/icm-journaling-circle.jpg",
+              "imageAlt": "Retreat participants sitting in a circle, writing in their journals",
+              "ratio": 1.333
+            },
+            {
+              "image": "/assets/icm-three-friends.jpg",
+              "imageAlt": "Three women smiling together outdoors during a retreat",
+              "ratio": 0.75
+            },
+            {
+              "image": "/assets/icm-sunset-group.jpg",
+              "imageAlt": "A retreat group smiling by the water at sunset",
+              "ratio": 1.333
+            },
+            {
+              "image": "/assets/icm-group-in-white.jpg",
+              "imageAlt": "An I Complete Me retreat group dressed in white, seated together behind a bowl of marigolds and candles",
+              "ratio": 0.75
+            },
+            {
+              "image": "/assets/icm-nature-walk.jpg",
+              "imageAlt": "A retreat group on a nature walk along a trail through the trees",
+              "ratio": 0.75
+            }
+          ]
         },
         {
           "_type": "pricing",
@@ -1280,7 +1306,7 @@
         {
           "_type": "hero",
           "variant": "editorial",
-          "image": "/assets/himalaya.jpg",
+          "image": "/assets/sheila-smiling.jpg",
           "eyebrow": "Free resources",
           "heading": "Start where you are,",
           "headingEm": "for free.",
@@ -1912,8 +1938,8 @@
       "sections": [
         {
           "_type": "hero",
-          "variant": "short",
-          "image": "/assets/himalaya.jpg",
+          "variant": "editorial",
+          "image": "/assets/sacred-feminine-circle.jpg",
           "eyebrow": "June 4–7, 2026 · Tirthan Valley",
           "heading": "The Sacred",
           "headingEm": "Feminine.",
@@ -1930,7 +1956,7 @@
           "_type": "split",
           "image": "/assets/sacred-feminine-petals.webp",
           "imageAlt": "A smiling woman seated in a shower of flower petals at a retreat",
-          "imageSide": "right",
+          "imageSide": "left",
           "eyebrow": "For women",
           "heading": "You are",
           "headingEm": "exhausted.",

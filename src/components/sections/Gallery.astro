@@ -1,0 +1,18 @@
+---
+const { s } = Astro.props;
+// Wide photos fill the first row and tall photos the second, each at equal height and uncropped.
+const ratio = (p) => p.ratio || 1.333;
+const rows = [s.photos?.filter((p) => ratio(p) >= 1), s.photos?.filter((p) => ratio(p) < 1)].filter((r) => r?.length);
+---
+<section class="section sand center">
+  <div class="wrap">
+    <h2>{s.heading}{' '}{s.headingEm && <em>{s.headingEm}</em>}</h2>
+    {rows.map((row) => (
+      <div class="gallery">
+        {row.map((p) => (
+          <figure style={`--r:${ratio(p)}`}><img src={p.image} alt={p.imageAlt} loading="lazy" /></figure>
+        ))}
+      </div>
+    ))}
+  </div>
+</section>
