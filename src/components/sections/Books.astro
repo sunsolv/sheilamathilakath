@@ -13,7 +13,7 @@ const action = (b, name) => b.razorpayLink ? { label: t.buyRazorpay, href: b.raz
       const a = action(b, name);
       return (
         <article class="book reveal">
-          <div class="stage">
+          <div class:list={['stage', { wide: /mockup/.test(b.cover), square: /square-mockup/.test(b.cover) }]}>
             {b.cover
               ? <img src={b.cover} alt={`Cover of ${name}`} loading="lazy" />
               : <div class="cover-art"><img src={settings.logo} alt="" /><span>{name}</span></div>}

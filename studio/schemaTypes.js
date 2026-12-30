@@ -33,7 +33,7 @@ const sections = [
     str('variant', 'Layout', { options: { list: [
     { title: 'Full screen picture or video', value: 'full' }, { title: 'Shorter picture banner', value: 'short' },
     { title: 'Words beside a picture', value: 'editorial' }, { title: 'Words only', value: 'minimal' },
-  ] } }), bool('video', 'Use the moonlit sea video'), media('image', 'Background image'),
+  ] } }), bool('video', 'Use the moonlit sea video'), str('imagePosition', 'Picture focus (e.g. center 30%)'), media('image', 'Background image'),
     str('notice', 'Notice badge'), ...heading, text('lead', 'Introduction'), list('buttons', 'Buttons', 'button'),
   ]),
   section('dawn', 'Sunrise quote', [text('text', 'Quote')]),
@@ -41,7 +41,7 @@ const sections = [
   section('stats', 'Numbers strip', [list('items', 'Numbers', 'statItem')]),
   section('split', 'Image beside text', [
     theme, anchor, str('imageSide', 'Image side', { options: { list: ['left', 'right'] } }), media('image', 'Image'), str('imageAlt', 'Image description (for SEO and screen readers)'),
-    ...heading, text('lead', 'Introduction'), paragraphs('paragraphs', 'Paragraphs'), one('textLink', 'Text link', 'navItem'), one('button', 'Button', 'button'),
+    ...heading, text('lead', 'Introduction'), paragraphs('paragraphs', 'Paragraphs'), strings('points', 'Tick list'), one('textLink', 'Text link', 'navItem'), one('button', 'Button', 'button'),
     str('instagram', 'Instagram video link (shown instead of the photo)'), str('videoTitle', 'Video description')]),
   section('pathCards', 'Large image cards', [theme, anchor, ...heading, list('cards', 'Cards', 'pathCard')]),
   section('imageBand', 'Full-width photo', [media('image', 'Photo'), str('imageAlt', 'Photo description'), str('heading', 'Heading'), text('text', 'Text'), one('button', 'Button', 'button')]),
@@ -95,7 +95,7 @@ const objects = [
   object('cardItem', 'Card', [str('title', 'Title'), str('tag', 'Small label'), text('text', 'Text'), str('linkLabel', 'Link text'), str('href', 'Link'), str('waMessage', 'Or: WhatsApp message')]),
   object('timelineItem', 'Step', [str('title', 'Title'), text('text', 'Text')]),
   object('tagColumn', 'Column', [str('heading', 'Heading'), str('eyebrow', 'Small label'), str('headingEm', 'Highlighted words'), strings('tags', 'Tags'), one('button', 'Button', 'button')]),
-  object('pageQuote', 'Quote', [text('quote', 'Quote'), str('name', 'Name')]),
+  object('pageQuote', 'Quote', [str('highlight', 'Big line (optional: shows this quote across the top)'), text('quote', 'Quote'), str('name', 'Name')]),
   object('accordionItem', 'Item', [str('title', 'Title / question'), text('text', 'Text / answer'), str('bookingName', 'Show “Book this” for')]),
   object('quizQuestion', 'Question', [str('question', 'Question'), list('answers', 'Answers', 'quizAnswer')]),
   object('quizAnswer', 'Answer', [str('label', 'Answer'), str('result', 'Counts towards result (key)')]),

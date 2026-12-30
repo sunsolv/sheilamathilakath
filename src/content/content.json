@@ -28,11 +28,6 @@
             "note": "Private, in-depth work"
           },
           {
-            "label": "SEEN",
-            "href": "/seen/",
-            "note": "A 4-weekend program"
-          },
-          {
             "label": "Group Programs",
             "href": "/group-programs/",
             "note": "Five journeys in company"
@@ -41,11 +36,6 @@
             "label": "Retreats",
             "href": "/retreats/",
             "note": "I Complete Me · Sacred Feminine"
-          },
-          {
-            "label": "Sacred Feminine",
-            "href": "/sacred-feminine/",
-            "note": "A retreat for women"
           },
           {
             "label": "Healing Experiences",
@@ -261,7 +251,7 @@
       "award": "Nominated, Author Academy Awards",
       "subtitle": "A journey to finding your missing pieces.",
       "summary": "If you've spent your life searching for the right partner, body, friends or place to live, this one's for you. There's no overnight transformation, but do the tasks and you'll love the person you're becoming.",
-      "cover": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/GqZdDicm.jpg",
+      "cover": "/assets/i-complete-me-square-mockup.jpg",
       "buyLink": "https://amzn.eu/d/a8O4FV1",
       "price": "",
       "razorpayLink": ""
@@ -273,7 +263,7 @@
       "award": "Gurucool Book of the Year 2024",
       "subtitle": "The printed home of my reels and shorts.",
       "summary": "Whether you're looking for inspiration, comfort on a hard day or a simple daily message, let this be your guiding light.",
-      "cover": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/TfP4Fbigbooks2.jpg",
+      "cover": "/assets/big-book-of-cliches-mockup.webp",
       "buyLink": "https://amzn.to/3QaRAGC",
       "price": "",
       "razorpayLink": ""
@@ -285,7 +275,7 @@
       "award": "Notes & Thoughts",
       "subtitle": "A few quiet words to begin the day.",
       "summary": "Short notes to read slowly, one morning at a time.",
-      "cover": "",
+      "cover": "/assets/morning-whispers-square-mockup.webp",
       "buyLink": "",
       "price": "",
       "razorpayLink": ""
@@ -297,7 +287,7 @@
       "award": "Card deck",
       "subtitle": "Draw one when you need a nudge.",
       "summary": "A deck to keep close for moments of doubt, decision or beginning again.",
-      "cover": "",
+      "cover": "/assets/power-cards-mockup.webp",
       "buyLink": "",
       "price": "",
       "razorpayLink": ""
@@ -688,8 +678,8 @@
         {
           "_type": "split",
           "imageSide": "right",
-          "image": "/assets/bloom.jpg",
-          "imageAlt": "Dahlias in bloom against a stone wall",
+          "image": "/assets/coaching-session.webp",
+          "imageAlt": "Sheila Mathilakath taking notes during a one-to-one coaching session",
           "eyebrow": "What it is",
           "heading": "Your story,",
           "headingEm": "your pace.",
@@ -949,7 +939,6 @@
         {
           "_type": "hero",
           "variant": "full",
-          "video": true,
           "notice": "New dates to be announced",
           "eyebrow": "Retreats",
           "heading": "Come home to",
@@ -966,7 +955,9 @@
               "href": "#i-complete-me",
               "style": "line"
             }
-          ]
+          ],
+          "image": "/assets/retreat-breathing.webp",
+          "imagePosition": "center 20%"
         },
         {
           "_type": "cards",
@@ -1538,7 +1529,7 @@
         {
           "_type": "hero",
           "variant": "editorial",
-          "image": "https://d502jbuhuh9wk.cloudfront.net/orgData/63440d60e4b07268bc1beea0/pages/assets/images/x4dTdprofilesmall.jpg",
+          "image": "/assets/sheila-outdoor.jpg",
           "eyebrow": "About",
           "heading": "The work changed,",
           "headingEm": "because I did.",
@@ -1562,8 +1553,8 @@
         {
           "_type": "split",
           "imageSide": "left",
-          "image": "/assets/himalaya.jpg",
-          "imageAlt": "Portrait of Sheila Mathilakath",
+          "image": "/assets/sheila-speaking.jpg",
+          "imageAlt": "Sheila Mathilakath speaking with a microphone among an audience",
           "eyebrow": "Where I am now",
           "heading": "Less advice,",
           "headingEm": "more depth.",
@@ -1653,7 +1644,50 @@
           "_type": "testimonialsBlock",
           "eyebrow": "In their words",
           "heading": "What changes",
-          "headingEm": "inside."
+          "headingEm": "inside.",
+          "quotes": [
+            {
+              "name": "Sriram",
+              "quote": "I have worked with Sheila for over a decade, and her presence, guidance and coaching have played a meaningful role in helping me evolve into a better human being.\n\nShe is unassuming, funny, warm and yet refreshingly direct. Her repertoire of coaching tools and methodologies is vast, but what truly sets her apart is how deeply she cares about the people she works with and their transformation.\n\nI still remember instances during our early days of working together when she would call me at 5 a.m. to make sure I woke up and followed through on my practices! We have come a long way since then, but her commitment and dedication have remained phenomenal.\n\nMore recently, I have done some deep work with her on Intergenerational Trauma and every single session, I have walked away with a profound insight.\n\nI wholeheartedly recommend Sheila. She has made a genuinely positive difference in my life, and I believe that if you choose to work with her, you will experience that difference too.",
+              "highlight": "“I wholeheartedly recommend Sheila.”"
+            },
+            {
+              "name": "Lipsika Bhashyam",
+              "quote": "Sheila has blessed so many people with peace and happiness in her guidance. Working with her has been an amazing experience as she makes the session so warm, clear, interactive and on point. She being a great listener, helps us open up so much and the first session itself will be eye opening! So happy to have found Sheila! A true professional life coach with a heart of gold!"
+            },
+            {
+              "name": "Raj Vuppala",
+              "quote": "Sheila has been a blessing to me over the past 8 years. I was going through a difficult phase in life. My energies were low and my outlook was very negative. She helped me shift my energies and vibrational frequency. From bordering depression, I was able to quickly shift to a very positive state of mind during this period.\n\nShe helped me step out of my comfort zone and make bold decisions. I was able to take a leap of faith into the unknown and have landed safely in a treasure trove.\n\nI am in a wonderful space right now and am truly grateful to Sheila for all her help, support and guidance through the years."
+            },
+            {
+              "name": "Shilpa Nainani",
+              "quote": "Sheila is an extremely intuitive coach. In my coaching period with her, I grew - both personally and professionally. She is non judgmental and will push you to go beyond your own boundaries. More than anything, she is very giving and always ready to help. While she herself grows and upgrades herself, she also makes sure that her clients are with her, and on it in all capacities."
+            },
+            {
+              "name": "Vidhya Vinay",
+              "quote": "Sheila is a brilliant coach who can dip into her vast knowledge and experience to share insights. She is generous with sharing her knowledge and time! She can be tough and empathetic too. I have enjoyed dipping into the wisdom and humour of her sessions."
+            },
+            {
+              "name": "Sarala Pericharla",
+              "quote": "Signing up for coaching is the best gift I could have given myself. Across 10 sessions, she equipped me with unique tools and a valuable third-eye perspective to break old patterns and conditionings that even close friends couldn’t help navigate."
+            },
+            {
+              "name": "Sreedevi Srinivasan",
+              "quote": "My journey with Sheila has been very profound. Her sessions have always been one stop solutions to my problems, deeply inspiring me to stay motivated."
+            },
+            {
+              "name": "Queenie",
+              "quote": "From one on one sessions to the online group sessions to the retreat Sheila conducts are extremely wonderful. She is so very genuine in her service it’s impeccable. Much gratitude to the universe that I met her."
+            },
+            {
+              "name": "Hema Menocha",
+              "quote": "Sheila is a wonderful coach and guide who is actively involved with every aspect of every individual’s betterment who come in contact with her."
+            },
+            {
+              "name": "Latha Sriram",
+              "quote": "I love the way you infuse humour into even the most serious subjects. It changed my entire approach."
+            }
+          ]
         },
         {
           "_type": "community",
@@ -1814,7 +1848,7 @@
         {
           "_type": "hero",
           "variant": "short",
-          "image": "/assets/pine-slope.jpg",
+          "image": "/assets/healing-circle.webp",
           "eyebrow": "The same story, again",
           "heading": "Intergenerational",
           "headingEm": "Trauma Healing",
@@ -1825,7 +1859,8 @@
               "style": "sun",
               "waMessage": "Hello Sheila, I’d like the details of The Pattern Map session."
             }
-          ]
+          ],
+          "imagePosition": "center 22%"
         },
         {
           "_type": "split",
@@ -1873,16 +1908,16 @@
     {
       "slug": "sacred-feminine",
       "title": "Sacred Feminine Retreat — Sheila Mathilakath",
-      "description": "A women’s retreat with Sheila Mathilakath: Family Constellation, intergenerational trauma release, yoga, sound baths and real sisterhood.",
+      "description": "Sacred Feminine, a women’s retreat in Tirthan Valley, Himachal Pradesh, with Sheila Mathilakath: Family Constellation, womb healing, yoga and sound healing.",
       "sections": [
         {
           "_type": "hero",
           "variant": "short",
           "image": "/assets/himalaya.jpg",
-          "eyebrow": "A retreat for women",
+          "eyebrow": "June 4–7, 2026 · Tirthan Valley",
           "heading": "The Sacred",
           "headingEm": "Feminine.",
-          "lead": "Heal what has been handed down, in real sisterhood.",
+          "lead": "Beyond the roles. Back to yourself.",
           "buttons": [
             {
               "label": "Sign up for updates",
@@ -1893,15 +1928,40 @@
         },
         {
           "_type": "split",
-          "image": "/assets/flowers-trees.jpg",
-          "imageAlt": "Flowers beside a stone cottage in a wooded garden",
+          "image": "/assets/sacred-feminine-petals.webp",
+          "imageAlt": "A smiling woman seated in a shower of flower petals at a retreat",
           "imageSide": "right",
           "eyebrow": "For women",
-          "heading": "You can end",
-          "headingEm": "the cycle.",
-          "lead": "Inherited family trauma shapes who we are. We pass on to our children what we haven't resolved in ourselves. You can end the cycle.",
+          "heading": "You are",
+          "headingEm": "exhausted.",
+          "lead": "Not just physically. Emotionally. Mentally. Spiritually.",
           "paragraphs": [
-            "A women's retreat of inspired conversations and meditation: Family Constellation, intergenerational trauma release, womb cleansing, chakra rebalancing and shadow work, with daily yoga, sound baths, free time in nature and real sisterhood."
+            "You can’t switch off. You overthink everything. You give so much to everyone else… and have nothing left.",
+            "And honestly? You miss YOU.",
+            "And that’s why you need this retreat."
+          ],
+          "button": {
+            "label": "Sign up for updates",
+            "href": "#updates",
+            "style": "sun"
+          }
+        },
+        {
+          "_type": "split",
+          "theme": "sand",
+          "imageSide": "left",
+          "eyebrow": "June 4–7, 2026 · Tirthan Valley, Himachal Pradesh",
+          "heading": "The mountains are calling you,",
+          "headingEm": "sisters.",
+          "lead": "Your experience includes:",
+          "points": [
+            "Deep healing workshops with Sheila Mathilakath",
+            "Family Constellation, womb healing & shadow work",
+            "Yoga, meditation & sound healing",
+            "Waterfalls, nature walks & mountain slow living",
+            "Hot-seat coaching + powerful sisterhood",
+            "Beautiful stay + nourishing meals",
+            "All travel, ex-Chandigarh"
           ],
           "button": {
             "label": "Sign up for updates",

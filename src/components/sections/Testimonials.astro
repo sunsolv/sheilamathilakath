@@ -3,12 +3,25 @@ import Heading from '../Heading.astro';
 const { s, content } = Astro.props;
 // A page can have its own quotes; otherwise it shows the shared testimonials.
 const quotes = s.quotes?.length ? s.quotes : content.testimonials;
+// A quote with a highlight line is shown large across the top. Many quotes become a wall of cards.
+const featured = quotes.find((t) => t.highlight);
+const rest = quotes.filter((t) => t !== featured);
+const wall = rest.length > 3;
 ---
 <section class:list={['section', s.theme]}>
   <div class="wrap">
     <Heading {...s} class="head center reveal" />
-    <div class="quotes">
-      {quotes.map((t) => <figure class="quote reveal"><blockquote>{t.quote}</blockquote><figcaption><cite>{t.name}</cite></figcaption></figure>)}
+    {featured && (
+      <figure class="spotlight reveal">
+        <p class="spotlight-line">{featured.highlight}</p>
+        <div>
+          <blockquote>{featured.quote}</blockquote>
+          <figcaption><cite>{featured.name}</cite></figcaption>
+        </div>
+      </figure>
+    )}
+    <div class={wall ? 'wall' : 'quotes'}>
+      {rest.map((t) => <figure class:list={[wall ? 'voice' : 'quote', 'reveal']}><blockquote>{t.quote}</blockquote><figcaption><cite>{t.name}</cite></figcaption></figure>)}
     </div>
   </div>
 </section>

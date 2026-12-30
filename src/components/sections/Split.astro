@@ -8,16 +8,17 @@ const code = s.instagram?.match(/instagram\.com\/(?:reels?|p)\/([\w-]+)/)?.[1];
 const frame = /\.png(\?|$)/.test(s.image) ? 'cutout' : 'arch';
 ---
 <section class:list={['section', s.theme]} id={s.anchor}>
-  <div class="wrap split">
-    {imageFirst && (code ? <div class="insta reveal"><iframe src={`https://www.instagram.com/reel/${code}/embed/`} title={s.videoTitle || 'Video on Instagram'} scrolling="no" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <div class:list={[frame, 'reveal']}><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>)}
+  <div class:list={['wrap', 'split', { solo: !s.image && !code }]}>
+    {(s.image || code) && imageFirst && (code ? <div class="insta reveal"><iframe src={`https://www.instagram.com/reel/${code}/embed/`} title={s.videoTitle || 'Video on Instagram'} scrolling="no" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <div class:list={[frame, 'reveal']}><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>)}
     <div class="stack reveal">
       {s.eyebrow && <p class="eyebrow">{s.eyebrow}</p>}
       <h2>{s.heading}{' '}<em>{s.headingEm}</em></h2>
       {s.lead && <p class="lead">{s.lead}</p>}
       {s.paragraphs?.map((p) => <p>{p}</p>)}
+      {s.points?.length > 0 && <ul class="checks">{s.points.map((i) => <li>{i}</li>)}</ul>}
       {s.textLink && <p><a class="more" href={s.textLink.href}>{s.textLink.label}</a></p>}
       {s.button && <div><Button button={s.button} phone={settings.phone} /></div>}
     </div>
-    {!imageFirst && (code ? <div class="insta reveal"><iframe src={`https://www.instagram.com/reel/${code}/embed/`} title={s.videoTitle || 'Video on Instagram'} scrolling="no" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <div class:list={[frame, 'reveal']}><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>)}
+    {(s.image || code) && !imageFirst && (code ? <div class="insta reveal"><iframe src={`https://www.instagram.com/reel/${code}/embed/`} title={s.videoTitle || 'Video on Instagram'} scrolling="no" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div> : <div class:list={[frame, 'reveal']}><img src={s.image} alt={s.imageAlt} loading="lazy" /></div>)}
   </div>
 </section>

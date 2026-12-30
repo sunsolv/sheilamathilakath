@@ -10,3 +10,5 @@ studio/.env
 backups/
 studio/seed.ndjson
 dist-pages/
+# Original photos waiting to be placed. Only the ones used on the site are copied to public/assets.
+photos/

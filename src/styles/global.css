@@ -558,3 +558,33 @@ body:not(.home) .hero.cinema .wrap{padding-bottom:clamp(44px,7vh,80px);padding-t
 /* Larger small text needs a little less letter spacing to stay on one line. */
 .btn,.nav .btn,.more{letter-spacing:.12em}
 .eyebrow{letter-spacing:.2em}
+
+/* A landscape book mock-up is shown whole, not cropped to a single cover. */
+.stage.wide{padding:0;min-height:0;background:none}
+.stage.wide::after{display:none}
+.stage.wide>img{max-width:none;height:auto;aspect-ratio:auto;border-radius:var(--r);box-shadow:var(--lift)}
+.stage.wide.square>img{max-width:520px}
+.book:hover .stage.wide>img{transform:translateY(-6px)}
+@media (min-width:961px){
+  .book:has(.wide){grid-template-columns:1.3fr 1fr}
+  .book:has(.wide):nth-of-type(even){grid-template-columns:1fr 1.3fr}
+}
+
+/* A text section without a photo sits centred, with its tick list underneath. */
+.split.solo{grid-template-columns:minmax(0,1fr);max-width:980px;text-align:center}
+.split.solo .stack{justify-items:center;align-items:center}
+.split.solo .eyebrow{justify-content:center}
+.split.solo .checks{width:100%;text-align:left}
+
+/* Testimonials page: one story across the top, then a wall of cards of mixed lengths. */
+.spotlight{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px);align-items:center;margin:0 0 22px;padding:clamp(28px,5vw,64px);background:radial-gradient(70% 120% at 0% 0%,#fbe6c6,rgba(251,230,198,0) 70%),var(--paper);border:1px solid var(--line);border-radius:var(--r)}
+.spotlight-line{font:italic 300 clamp(28px,3.2vw,42px)/1.22 var(--serif);color:var(--ember)}
+.spotlight blockquote{white-space:pre-line;font-size:15.5px;line-height:1.8}
+.spotlight figcaption{margin-top:24px}
+.wall{columns:3 300px;column-gap:22px}
+.voice{break-inside:avoid;margin:0 0 22px;padding:30px 28px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
+.voice::before{content:"“";display:block;height:30px;font:300 64px/.8 var(--serif);color:var(--gold)}
+.voice blockquote{white-space:pre-line;font-size:15.5px;line-height:1.75}
+.voice figcaption{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.voice cite,.spotlight cite{font-style:normal;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
+@media (max-width:760px){.spotlight{grid-template-columns:minmax(0,1fr)}}
