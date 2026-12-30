@@ -1,0 +1,4 @@
+Contact: mailto:sheila@lumiere24.com
+Expires: 2027-12-29T09:09:05.091Z
+Preferred-Languages: en
+Canonical: https://www.sheilamathilakath.com/.well-known/security.txt
