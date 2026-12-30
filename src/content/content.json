@@ -30,17 +30,22 @@
           {
             "label": "SEEN",
             "href": "/seen/",
-            "note": "Details coming soon"
+            "note": "A 4-weekend program"
           },
           {
             "label": "Group Programs",
             "href": "/group-programs/",
-            "note": "Four journeys in company"
+            "note": "Five journeys in company"
           },
           {
             "label": "Retreats",
             "href": "/retreats/",
             "note": "I Complete Me · Sacred Feminine"
+          },
+          {
+            "label": "Sacred Feminine",
+            "href": "/sacred-feminine/",
+            "note": "A retreat for women"
           },
           {
             "label": "Healing Experiences",
@@ -238,8 +243,8 @@
       "order": 1
     },
     {
-      "quote": "This retreat made me realize that I can create wonders if I believe in myself.",
-      "name": "Queeni Soares",
+      "quote": "Signing up for coaching is the best gift I could have given myself. Across 10 sessions, she equipped me with unique tools and a valuable third-eye perspective to break old patterns and conditionings that even close friends couldn’t help navigate.",
+      "name": "Sarala Pericharla",
       "order": 2
     },
     {
@@ -494,7 +499,7 @@
               "points": [
                 "A space to be heard",
                 "No performing, no fixing",
-                "Details coming soon"
+                "A 4-weekend program"
               ],
               "link": "/seen/"
             },
@@ -615,16 +620,16 @@
               "href": "/one-to-one-coaching/"
             },
             {
-              "tag": "Coming soon",
+              "tag": "Group program",
               "title": "SEEN",
-              "text": "Something new is taking shape.",
-              "linkLabel": "Hear first",
+              "text": "A 4-weekend program for women who feel something’s missing but can’t name it yet.",
+              "linkLabel": "Explore SEEN",
               "href": "/seen/"
             },
             {
               "tag": "Together",
               "title": "Group Programs",
-              "text": "Steps to Self Love, Abundance Reset, Wounds to Wisdom, Zero Repeat.",
+              "text": "SEEN, Steps to Self Love, Abundance Reset, Wounds to Wisdom, Zero Repeat.",
               "linkLabel": "See programs",
               "href": "/group-programs/"
             },
@@ -757,8 +762,8 @@
               "name": "Vidhya Vinay"
             },
             {
-              "quote": "She equipped me with unique tools and a valuable third-eye perspective to break old patterns and conditionings that even close friends couldn’t help navigate. ♥️",
-              "name": "Sarala Pericherala"
+              "quote": "Signing up for coaching is the best gift I could have given myself. Across 10 sessions, she equipped me with unique tools and a valuable third-eye perspective to break old patterns and conditionings that even close friends couldn’t help navigate.",
+              "name": "Sarala Pericharla"
             },
             {
               "quote": "I love the way you infuse humour into even the most serious subjects. It changed my entire approach.",
@@ -846,14 +851,14 @@
           "eyebrow": "Stay close",
           "heading": "Be the first",
           "headingEm": "to know.",
-          "lead": "Leave your name and email, and we will write when SEEN opens."
+          "lead": "Leave your name and email, and we will write when new SEEN dates open."
         }
       ]
     },
     {
       "slug": "group-programs",
       "title": "Group Programs — Sheila Mathilakath",
-      "description": "Group programs with Sheila Mathilakath: Steps to Self Love, Abundance Reset, Wounds to Wisdom and Zero Repeat.",
+      "description": "Group programs with Sheila Mathilakath: SEEN, Steps to Self Love, Abundance Reset, Wounds to Wisdom and Zero Repeat.",
       "sections": [
         {
           "_type": "hero",
@@ -862,7 +867,7 @@
           "eyebrow": "Group programs",
           "heading": "Healing is easier",
           "headingEm": "in company.",
-          "lead": "Four journeys, each shared with people who understand."
+          "lead": "Five journeys, each shared with people who understand."
         },
         {
           "_type": "cards",
@@ -873,6 +878,13 @@
           "headingEm": "journey.",
           "lead": "",
           "items": [
+            {
+              "tag": "Group program",
+              "title": "SEEN",
+              "text": "A 4-weekend program for women who feel something’s missing but can’t name it yet.",
+              "linkLabel": "Explore SEEN",
+              "href": "/seen/"
+            },
             {
               "tag": "Group program",
               "title": "Steps to Self Love",
@@ -977,7 +989,7 @@
               "title": "Sacred Feminine",
               "text": "Heal what has been handed down, in real sisterhood.",
               "linkLabel": "Read about it",
-              "href": "#sacred-feminine"
+              "href": "/sacred-feminine/"
             }
           ],
           "layout": "tiles"
@@ -1121,26 +1133,6 @@
           "eyebrow": "Past participants",
           "heading": "They came home",
           "headingEm": "to themselves."
-        },
-        {
-          "_type": "split",
-          "theme": "dark",
-          "imageSide": "right",
-          "image": "/assets/flowers-trees.jpg",
-          "imageAlt": "Flowers beside a stone cottage in a wooded garden",
-          "eyebrow": "For women",
-          "heading": "The Sacred",
-          "headingEm": "Feminine.",
-          "lead": "Inherited family trauma shapes who we are. We pass on to our children what we haven't resolved in ourselves. You can end the cycle.",
-          "paragraphs": [
-            "A women's retreat of inspired conversations and meditation: Family Constellation, intergenerational trauma release, womb cleansing, chakra rebalancing and shadow work, with daily yoga, sound baths, free time in nature and real sisterhood."
-          ],
-          "button": {
-            "label": "Sign up for updates",
-            "href": "#updates",
-            "style": "sun"
-          },
-          "anchor": "sacred-feminine"
         },
         {
           "_type": "accordion",
@@ -1353,16 +1345,47 @@
           "lead": "Find a quiet corner and headphones if you have them.",
           "items": [
             {
-              "title": "Meditation one",
-              "note": "Coming soon",
-              "audio": ""
+              "title": "Before You Get Out of Bed — Do This First",
+              "note": "Morning · 13 min",
+              "video": "https://www.youtube.com/watch?v=IvVzo6giwD0"
             },
             {
-              "title": "Meditation two",
-              "note": "Coming soon",
-              "audio": ""
+              "title": "When You Feel Empty For No Reason",
+              "note": "Feeling empty · 19 min",
+              "video": "https://www.youtube.com/watch?v=1O9K9zIFq80"
+            },
+            {
+              "title": "A 15-Minute Morning Meditation to Start Your Day Grounded",
+              "note": "Grounding · 15 min",
+              "video": "https://www.youtube.com/watch?v=UKDf1ZL0e-0"
+            },
+            {
+              "title": "Stop Pushing Money Away: Feel Safe Receiving Abundance",
+              "note": "Abundance · 54 min",
+              "video": "https://www.youtube.com/watch?v=gyQ1vKPYsuI"
+            },
+            {
+              "title": "When Did You Last Fall Asleep Without Your Mind Running?",
+              "note": "Sleep · 21 min",
+              "video": "https://www.youtube.com/watch?v=rKD8bpISrqg"
+            },
+            {
+              "title": "Sacred Pause: A New Moon Meditation",
+              "note": "New moon · 19 min",
+              "video": "https://www.youtube.com/watch?v=A8CF8rcBV2I"
+            },
+            {
+              "title": "Moonlight Threshold: Full Moon Meditation",
+              "note": "Full moon · 19 min",
+              "video": "https://www.youtube.com/watch?v=hEZ76-usnEA"
+            },
+            {
+              "title": "Mother Earth’s Energy: Deep Healing Music for the Heart Chakra",
+              "note": "Healing music · 3 hr 19 min",
+              "video": "https://www.youtube.com/watch?v=nO3QrOifFOQ"
             }
-          ]
+          ],
+          "playlist": "https://youtube.com/playlist?list=PLOnF_52a7ljb_ZMDAubDrf0qKrFpwytRZ"
         },
         {
           "_type": "cta",
@@ -1523,6 +1546,21 @@
         },
         {
           "_type": "split",
+          "imageSide": "right",
+          "image": "/assets/sheila-coaching.jpg",
+          "imageAlt": "Sheila Mathilakath seated at a table with copies of her book",
+          "eyebrow": "Founder and Lead Coach, Lumiere24",
+          "heading": "Meet",
+          "headingEm": "Sheila.",
+          "lead": "Sheila Mathilakath, Founder and Lead Coach, Lumiere24, is an internationally Certified Master Spirit Life Coach and NLP-K practitioner.",
+          "paragraphs": [
+            "She is also a Metaphors of Movement Coach and is a specialist in using your language palette to understand and push through your challenges. She’s the author of the books, I COMPLETE ME, which was nominated for the Author Academy Award, a NY Times event, Big Book of Cliches & Morning Whispers, Notes & thoughts.",
+            "With more than three decades of hands-on experience, Sheila Mathilakath shares with her clients that success is not a game of chance or luck of the draw. Her views are radical and result-oriented. She shows you the exact blueprint to shake you into action and progress.",
+            "She is known for her tough love mentoring style and passion to help her clients push their edges and fly. With a no-nonsense demeanour and a say-it-as-she-sees-it manner, she is a widely respected motivational speaker who inspires action and progress."
+          ]
+        },
+        {
+          "_type": "split",
           "imageSide": "left",
           "image": "/assets/himalaya.jpg",
           "imageAlt": "Portrait of Sheila Mathilakath",
@@ -1580,8 +1618,7 @@
             "Kundalini Reiki",
             "EFT",
             "Angel Tarot",
-            "Bach Flower Remedies",
-            "Access Bars"
+            "Bach Flower Remedies"
           ]
         },
         {
@@ -1830,6 +1867,56 @@
             "style": "sun",
             "waMessage": "Hello Sheila, I’d like the details of The Pattern Map session."
           }
+        }
+      ]
+    },
+    {
+      "slug": "sacred-feminine",
+      "title": "Sacred Feminine Retreat — Sheila Mathilakath",
+      "description": "A women’s retreat with Sheila Mathilakath: Family Constellation, intergenerational trauma release, yoga, sound baths and real sisterhood.",
+      "sections": [
+        {
+          "_type": "hero",
+          "variant": "short",
+          "image": "/assets/himalaya.jpg",
+          "eyebrow": "A retreat for women",
+          "heading": "The Sacred",
+          "headingEm": "Feminine.",
+          "lead": "Heal what has been handed down, in real sisterhood.",
+          "buttons": [
+            {
+              "label": "Sign up for updates",
+              "href": "#updates",
+              "style": "sun"
+            }
+          ]
+        },
+        {
+          "_type": "split",
+          "image": "/assets/flowers-trees.jpg",
+          "imageAlt": "Flowers beside a stone cottage in a wooded garden",
+          "imageSide": "right",
+          "eyebrow": "For women",
+          "heading": "You can end",
+          "headingEm": "the cycle.",
+          "lead": "Inherited family trauma shapes who we are. We pass on to our children what we haven't resolved in ourselves. You can end the cycle.",
+          "paragraphs": [
+            "A women's retreat of inspired conversations and meditation: Family Constellation, intergenerational trauma release, womb cleansing, chakra rebalancing and shadow work, with daily yoga, sound baths, free time in nature and real sisterhood."
+          ],
+          "button": {
+            "label": "Sign up for updates",
+            "href": "#updates",
+            "style": "sun"
+          }
+        },
+        {
+          "_type": "signup",
+          "anchor": "updates",
+          "listName": "Sacred Feminine",
+          "eyebrow": "Stay close",
+          "heading": "Hear about the",
+          "headingEm": "next dates.",
+          "lead": "Sign up to get updates on Sacred Feminine."
         }
       ]
     }

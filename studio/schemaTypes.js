@@ -62,7 +62,7 @@ const sections = [
   section('textPage', 'Plain text page', [str('heading', 'Heading'), str('headingEm', 'Heading: highlighted words'), paragraphs('paragraphs', 'Paragraphs (start one with ## to make it a heading)')]),
   section('signup', 'Sign up for updates', [anchor, str('listName', 'List name (shown in the email you receive)'), ...heading, text('lead', 'Introduction')]),
   section('quiz', 'Quiz', [list('questions', 'Questions', 'quizQuestion'), list('results', 'Results', 'quizResult')]),
-  section('meditations', 'Meditations', [theme, anchor, ...heading, text('lead', 'Introduction'), list('items', 'Meditations', 'meditationItem')]),
+  section('meditations', 'Meditations', [theme, anchor, ...heading, text('lead', 'Introduction'), list('items', 'Meditations', 'meditationItem'), str('playlist', 'YouTube playlist link')]),
 ];
 
 // All fixed wording on the site, grouped. A blank field shows the standard wording.
@@ -100,7 +100,7 @@ const objects = [
   object('quizQuestion', 'Question', [str('question', 'Question'), list('answers', 'Answers', 'quizAnswer')]),
   object('quizAnswer', 'Answer', [str('label', 'Answer'), str('result', 'Counts towards result (key)')]),
   object('quizResult', 'Result', [str('title', 'Title'), str('key', 'Key'), text('text', 'Text'), str('linkLabel', 'Button text'), str('href', 'Button link')]),
-  object('meditationItem', 'Meditation', [str('title', 'Title'), str('note', 'Short note'), mediaFile('audio', 'Audio (upload an MP3 or M4A)')]),
+  object('meditationItem', 'Meditation', [str('title', 'Title'), str('note', 'Short note'), str('video', 'YouTube video link'), mediaFile('audio', 'Audio (upload an MP3 or M4A)')]),
   object('priceItem', 'Price', [str('amount', 'Amount'), str('label', 'Who it is for')]),
 ];
 

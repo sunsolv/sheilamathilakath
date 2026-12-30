@@ -1,18 +1,81 @@
 ---
 import Heading from '../Heading.astro';
 const { s } = Astro.props;
+const videoId = (url) => url?.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/)?.[1];
+const videos = (s.items || []).map((m) => ({ ...m, id: videoId(m.video) })).filter((m) => m.id);
+const others = (s.items || []).filter((m) => !videoId(m.video));
+const first = videos[0];
 ---
 <section class:list={['section', s.theme]} id={s.anchor}>
   <div class="wrap">
     <Heading {...s} class="head reveal" />
-    <div class="cards">
-      {s.items?.map((m) => (
-        <article class="card reveal">
-          <h3>{m.title}</h3>
-          <p>{m.note}</p>
-          {m.audio && <audio controls preload="none" src={m.audio}></audio>}
-        </article>
-      ))}
-    </div>
+    {first && (
+      <div class="med reveal">
+        <div class="med-main">
+          <div class="med-screen">
+            <a href={`https://www.youtube.com/watch?v=${first.id}`} target="_blank" rel="noopener" aria-label={`Play ${first.title}`}>
+              <img src={`https://i.ytimg.com/vi/${first.id}/hqdefault.jpg`} alt="" loading="lazy" />
+              <span class="med-play" aria-hidden="true"></span>
+            </a>
+          </div>
+          <p class="med-note">{first.note}</p>
+          <h3 class="med-title" aria-live="polite">{first.title}</h3>
+        </div>
+        <div class="med-side">
+          <ul class="med-list">
+            {videos.map((m, i) => (
+              <li>
+                <a href={`https://www.youtube.com/watch?v=${m.id}`} target="_blank" rel="noopener" data-id={m.id} aria-current={i === 0 ? 'true' : undefined}>
+                  <img src={`https://i.ytimg.com/vi/${m.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" />
+                  <span><b>{m.title}</b><small>{m.note}</small></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          {s.playlist && <p><a class="more" href={s.playlist} target="_blank" rel="noopener">Open the playlist on YouTube</a></p>}
+        </div>
+      </div>
+    )}
+    {others.length > 0 && (
+      <div class="cards">
+        {others.map((m) => (
+          <article class="card reveal">
+            <h3>{m.title}</h3>
+            <p>{m.note}</p>
+            {m.audio && <audio controls preload="none" src={m.audio}></audio>}
+          </article>
+        ))}
+      </div>
+    )}
   </div>
 </section>
+
+<script>
+  // Videos play here on the page. YouTube is only loaded once someone presses play.
+  for (const box of document.querySelectorAll('.med')) {
+    const screen = box.querySelector('.med-screen');
+    const links = [...box.querySelectorAll('.med-list a')];
+    const play = (link) => {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.id}?autoplay=1&rel=0&playsinline=1`;
+      frame.title = link.querySelector('b').textContent;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      screen.replaceChildren(frame);
+      box.querySelector('.med-title').textContent = frame.title;
+      box.querySelector('.med-note').textContent = link.querySelector('small').textContent;
+      links.forEach((l) => l.removeAttribute('aria-current'));
+      link.setAttribute('aria-current', 'true');
+      // On small screens the list sits below the player, so bring the player into view.
+      if (screen.getBoundingClientRect().top < 80) screen.scrollIntoView({ block: 'center' });
+    };
+    const start = (e, link) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      play(link);
+    };
+    links.forEach((link) => link.addEventListener('click', (e) => start(e, link)));
+    screen.querySelector('a').addEventListener('click', (e) => start(e, links[0]));
+  }
+</script>
