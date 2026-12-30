@@ -1,14 +1,22 @@
 ---
 import Base from '../layouts/Base.astro';
 import { getContent } from '../lib/content.js';
-const { settings } = await getContent();
+import { pageName } from '../lib/pageList.js';
+const { settings, pages } = await getContent();
+const popular = ['start-here', 'work-with-me', 'retreats', 'shop', 'about', 'book-a-discovery-call']
+  .map((slug) => pages.find((p) => p.slug === slug))
+  .filter(Boolean);
 ---
 <Base title={`Page not found — ${settings.siteName}`} description="This page could not be found." settings={settings} noindex>
   <section class="section textpage center">
     <div class="wrap">
       <p class="eyebrow">404</p>
       <h1 style="font-size:clamp(32px,4.8vw,57.6px)">{settings.text.notFoundHeading}{' '}<em>{settings.text.notFoundHighlight}</em></h1>
-      <div class="btns"><a class="btn btn-sun" href="/">{settings.text.notFoundButton}</a></div>
+      <p class="lead" style="margin:20px auto 0">The page may have moved. These are good places to go next.</p>
+      <div class="btns" style="justify-content:center"><a class="btn btn-sun" href="/">{settings.text.notFoundButton}</a></div>
+      <ul style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;list-style:none;padding:0;margin:32px 0 0">
+        {popular.map((p) => <li><a href={`/${p.slug}/`}><u>{pageName(p)}</u></a></li>)}
+      </ul>
     </div>
   </section>
 </Base>

@@ -59,7 +59,7 @@ It is a snapshot: after changing content in the CMS, run the command again.
 2. AWS Amplify: new app from that repository (it reads `amplify.yml`). Add the `.env` values as environment variables.
 3. In Amplify, **Rewrites and redirects**: paste `amplify-redirects.json` so old links keep their search ranking.
 4. In Amplify, create an incoming webhook; add it in Sanity (API → Webhooks) so **Publish** rebuilds the site.
-5. Point the domain to Amplify, then submit `/sitemap-index.xml` in Google Search Console.
+5. Point the domain to Amplify, then submit `/sitemap.xml` in Google Search Console.
 
 ## Before launch
 
